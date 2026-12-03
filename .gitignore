@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+.juced/
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
+*.pyc
+__pycache__/
+.tooling/
+*.vst3/Contents/_CodeSignature/
+*.component/Contents/_CodeSignature/

@@ -1,0 +1,3 @@
+0177561b028d0a3932545bd75b2beea318a9174ba1e38bff8cd7e692ffbe00c7  Source/PluginEditor.cpp
+c187e88f2cf34083dbc0835980c2b4282e4159ffb72743b204bff2112cce0c94  Source/PluginProcessor.cpp
+fc4ecadd4ac0f3deeb155ea5c1cea8bb2dc2855d00b7f24d61d97dd432270324  Source/dsp/TuningEngine.cpp
