@@ -1,0 +1,60 @@
+LICENSING STATUS — READ BEFORE SHARING
+======================================
+
+This preview does NOT contain a project licence grant. Do not publish it on a
+public download site, marketplace, or social media until the points below are
+resolved.
+
+1. JUCE LICENSING
+-----------------
+The project is built with JUCE. JUCE is dual-licensed:
+  - AGPLv3 (open source), or
+  - a commercial JUCE licence.
+
+Distributing the compiled plug-in to other people is distribution. It requires
+one of:
+  - a valid commercial JUCE licence covering this product, or
+  - AGPLv3 compliance: provide the complete corresponding source, licence text,
+    notices, and the AGPL source offer to every recipient.
+
+The repository has no project-level LICENSE file yet. Decide which route
+applies before sharing outside your own machine. This note is not legal advice.
+
+2. PROJECT CODE LICENCE
+-----------------------
+The project source currently has no explicit licence. A binary preview cannot
+silently grant rights to the source. If you want friends to use the compiled
+plugin only, keep the source private and use a commercial JUCE licence (or a
+compatible proprietary EULA). If you want an open-source release, add a proper
+LICENSE and satisfy AGPL obligations.
+
+3. BRANDING / TRADE DRESS
+-------------------------
+The product is named independently ("Kusic Auto-Tune Suite"). It does not use
+Antares logos or assets. The interface is an
+independent reconstruction from public screenshots, but visual similarity to a
+commercial product can still raise trade-dress questions. A short legal review
+is recommended before public commercial distribution.
+
+4. FONTS AND ARTWORK
+--------------------
+No proprietary fonts or Antares artwork are bundled. The application icon is a
+project asset; confirm you have the right to redistribute it if it was produced
+by a third party.
+
+5. WHAT IS SAFE TO DO NOW
+-------------------------
+- Use it yourself on this Mac.
+- Share a local preview ZIP with a small number of friends for testing, if you
+  have the right to redistribute JUCE under your chosen route.
+- Keep the source and build tools out of the binary package.
+- Do not call it an official Antares/Auto-Tune product.
+
+6. BEFORE PUBLIC DISTRIBUTION
+-----------------------------
+- Resolve JUCE licensing and add the appropriate LICENSE/NOTICE files.
+- Obtain an Apple Developer ID certificate and notarize the macOS build.
+- Configure Windows Authenticode signing if distributing a Windows installer.
+- Validate a native Windows build and host load.
+- Add a real installer or a clearly versioned ZIP with checksums.
+- Decide on a final product version and support policy.

@@ -1,0 +1,69 @@
+Message to paste to your friend
+===============================
+
+Hey - here is the pitch correction plugin I have been building. It is a
+preview, not a finished product, so expect rough edges.
+
+  Download: <PASTE MEDIAFIRE LINK HERE>
+  Size: <FILL IN AFTER REGENERATING THE ZIP>
+  SHA-256: <FROM THE .sha256 FILE NEXT TO THE ZIP>
+
+Do not send the existing `REA-Tech-Pitch-Correction-1.2.0-macOS.zip` in
+`dist/UPLOAD/`: it is the old REA Tech build and predates the macOS 11
+deployment-target fix. Regenerate with `./scripts/package-macos.sh` first.
+
+The showcase PDF currently in the folder is also from the old REA Tech build;
+replace it (or leave it out) before sending.
+
+INSTALL (2 minutes, macOS only)
+
+  1. Double-click the ZIP to unzip it.
+
+  2. Pick the file that matches your DAW:
+       Logic Pro / GarageBand                 -> Pitch Correction/AU/Kusic Auto-Tune Suite.component
+       Ableton / FL / Cubase / Reaper /
+       Studio One / Bitwig                    -> Pitch Correction/VST3/Kusic Auto-Tune Suite.vst3
+
+     Copy it (do not double-click it) into:
+       .component -> ~/Library/Audio/Plug-Ins/Components
+       .vst3      -> ~/Library/Audio/Plug-Ins/VST3
+
+     Finder > press Shift+Cmd+G > paste the path > Return.
+     If the folder is not there: File > New Folder, name it exactly
+     "Components" or "VST3".
+
+  3. Quit your DAW fully (Cmd+Q), reopen it, look for "Kusic".
+
+  4. Not there? Rescan:
+       Ableton: Preferences > Plug-ins > Rescan (hold Option for a full rescan)
+       FL:      Options > Manage plug-ins > Find more plug-ins
+       Cubase:  Studio > VST Plug-in Manager > Update
+       Reaper:  Preferences > Plug-ins > VST > Re-scan
+       Logic/GarageBand: restart the app
+
+IF MAC SAYS "UNIDENTIFIED DEVELOPER"
+
+  Right-click the app > Open > Open again. Or System Settings >
+  Privacy & Security > "Open Anyway". I do not have a paid Apple developer
+  account, so this warning is expected. Please do not disable Gatekeeper.
+
+  Inside a DAW it usually loads with no warning. If your DAW refuses the AU,
+  use the VST3 instead.
+
+FIRST THINGS TO TRY
+
+  - Pick your voice type top-left (Tenor, Alto, Soprano...). That matters
+    more than anything else.
+  - RETUNE SPEED left = clearly tuned, right = natural. For "sounds like
+    me", start around 35-45 and leave Humanize low.
+  - The big circle in the middle shows the note it hears.
+  - KeyFinder (second plugin) guesses the key of a track and can send it
+    to the tuner. Ignore it if you do not need it.
+
+WINDOWS
+
+  Not ready. There is no Windows build yet - Windows only uses VST3 anyway
+  (AU is Mac-only). I will send a separate link once it is built and tested.
+
+If something sounds wrong, tell me what you sang, which voice type and mode
+you used, and what the middle circle showed. A screen recording is perfect.

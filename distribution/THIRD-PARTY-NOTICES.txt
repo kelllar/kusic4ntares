@@ -1,0 +1,66 @@
+THIRD-PARTY NOTICES
+===================
+
+Kusic Auto-Tune Suite and Kusic KeyFinder
+Copyright (c) 2026 REA Tech / @kusic 4ntares.
+
+This package includes software developed by third parties. Their notices and
+licence terms apply in addition to any licence for this project.
+
+
+JUCE
+----
+Built with JUCE, the cross-platform C++ framework by Raw Material Software
+Limited. https://juce.com
+
+JUCE is dual-licensed under the GNU Affero General Public License v3 (AGPLv3)
+or a commercial JUCE licence. This binary package does not by itself grant a
+JUCE redistribution licence. Before distributing it, confirm which JUCE route
+applies to you:
+
+  - AGPLv3: the complete corresponding source must be offered under AGPLv3,
+    with the AGPL notices, to anyone who receives the binary.
+  - Commercial JUCE licence: distribution is governed by that licence.
+
+JUCE is Copyright (c) Raw Material Software Limited. All rights reserved.
+See .tooling/JUCE/LICENSE.md in the source tree for the full JUCE notices.
+
+
+Apple frameworks (macOS builds)
+-------------------------------
+The macOS build links against Apple system frameworks including AudioToolbox,
+CoreAudio, CoreMIDI, Accelerate, AppKit, Foundation, Metal and QuartzCore.
+These are part of macOS and are not redistributed here.
+
+
+Microsoft runtime (Windows builds)
+----------------------------------
+A Windows build using the default dynamic MSVC runtime links against the
+Microsoft Visual C++ Redistributable. That runtime is not redistributed here;
+users may need the official Microsoft x64 redistributable. A static-runtime
+build would remove this dependency.
+
+
+Fonts
+-----
+No font files are bundled. The interface requests system fonts by name
+(SF Pro / Helvetica Neue / Avenir Next / Menlo / Futura, with system
+fallbacks). No Apple font files are redistributed.
+
+
+No Antares material
+-------------------
+This package contains no Antares source code, binaries, presets, artwork or
+other assets. "Auto-Tune" and "Antares" are trademarks of Antares Audio
+Technologies, Inc. This product is an independent implementation and is not
+affiliated with, endorsed by, sponsored by, or authorised by Antares.
+
+The interface is an independent reconstruction informed by publicly available
+product screenshots. Proprietary artwork and logos were not copied.
+
+
+Project licence
+---------------
+No project-level open-source or proprietary licence file is included yet. See
+LICENSING-PENDING.txt. Do not treat this preview as a grant of redistribution
+rights.

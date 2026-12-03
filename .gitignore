@@ -1,0 +1,11 @@
+build/
+dist/
+backup/
+release/
+.tooling/
+research/rea/
+*.png
+!docs/ui.png
+!Assets/icon.png
+!Assets/icon-small.png
+.DS_Store
